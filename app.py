@@ -57,7 +57,9 @@ if df.empty:
 orders = len(df)
 gmv = df.gmv.sum()
 aov = df.gmv.mean()
-on_time = 100*df.on_time.mean()
+valid_delivery = df["delivered_minutes"].notna() & df["promised_minutes"].notna()
+on_time_series = df.loc[valid_delivery, "delivered_minutes"] <= df.loc[valid_delivery, "promised_minutes"]
+on_time = float(on_time_series.mean() * 100) if len(on_time_series) > 0 else 0.0
 c1,c2,c3,c4 = st.columns(4)
 c1.metric("Delivered orders", f"{orders:,}")
 c2.metric("GMV", f"₹{gmv:,.0f}")
