@@ -1,0 +1,41 @@
+
+DATA QUALITY / ROW COUNTS
+raw_rows: 340249
+rows_after_order_status_dedup: 336547
+duplicate_order_status_rows_removed: 3702
+utc_timestamp_rows_by_source_or_Z: 102224
+test_rows_after_dedup: 900
+refunded_rows_after_dedup: 10005
+cancelled_rows_after_dedup: 8691
+unmapped_city_rows_after_dedup: 0
+delivered_non_test_all_weeks: 316981
+delivered_non_test_since_launch: 173726
+
+ORDERS-ONLY METRICS SINCE LAUNCH
+Net GMV by city:
+city_clean
+Bengaluru    32123771.74
+Mumbai       29164027.49
+Gurugram     17017372.66
+Hyderabad    16815852.52
+
+Night share (%): 16.89
+
+AOV GMV by band:
+hour_band
+Day (04-24)      575.30
+Night (00-04)    475.08
+
+On-time % by band:
+hour_band
+Day (04-24)      66.58
+Night (00-04)    80.31
+
+Night repeat rate (% of night customers with 2+ night orders): 85.72
+
+Refunded GMV % by band:
+hour_band
+Day (04-24)      1.81
+Night (00-04)    2.72
+
+Cleaned delivered orders written to: data/cleaned_orders.csv

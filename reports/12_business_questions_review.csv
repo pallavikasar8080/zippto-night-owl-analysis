@@ -1,0 +1,13 @@
+Question_No,Business_Question,Candidate_Provided_Result,Verification_Status
+1,Cleaned delivered orders,"316,981",Needs full rerun
+2,Net GMV by city,BLR ₹32.12M; Mumbai ₹29.16M; Gurugram ₹17.02M; Hyderabad ₹16.82M,Needs refund validation
+3,Night order share,16.89%,Recalculate
+4,Night/day AOV,₹475.08 / ₹575.30,Recalculate
+5,Night/day on-time,80.31% / 66.58%,Recalculate
+6,Night/day contribution margin,-₹21.52 / ₹97.17,Missing cost sheet
+7,Worst city night CM,Hyderabad -₹52.14/order,Missing cost sheet
+8,Night repeat rate,85.72%,Needs customer data
+9,Night/day refund rate,2.72% / 1.81%,Recalculate
+10,Duplicate rows removed,"3,702",Check dedup rule
+11,UTC-stamped raw rows,"102,224",Source count available
+12,Experiment lift,+14.85%,Missing assignment data
